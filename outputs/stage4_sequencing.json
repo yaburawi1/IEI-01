@@ -1,0 +1,678 @@
+{
+ "summary": {
+  "pairs": 28,
+  "precedence_evidence_based": 17,
+  "precedence_constraint_only": 3,
+  "conflicts": 5,
+  "abstentions": 3,
+  "constraint_cycles": 0
+ },
+ "decisions": [
+  {
+   "source": "cmu_15-112",
+   "target": "cmu_15-122",
+   "decision": "PRECEDES_CONSTRAINT",
+   "supporting_hypotheses": [],
+   "evidence_refs": [],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "institutional constraint only (no evidence-based preparation hypothesis)"
+  },
+  {
+   "source": "cmu_15-150",
+   "target": "cmu_15-122",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-150->cmu_15-122:2"
+   ],
+   "evidence_refs": [
+    "EV-00078",
+    "EV-04650",
+    "EV-04651"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports b BEFORE a"
+  },
+  {
+   "source": "cmu_15-122",
+   "target": "cmu_15-210",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-122->cmu_15-210:1",
+    "HP:cmu_15-122->cmu_15-210:2",
+    "HP:cmu_15-122->cmu_15-210:3",
+    "HP:cmu_15-122->cmu_15-210:4",
+    "HP:cmu_15-122->cmu_15-210:5",
+    "HP:cmu_15-122->cmu_15-210:6",
+    "HP:cmu_15-122->cmu_15-210:9"
+   ],
+   "evidence_refs": [
+    "EV-00002",
+    "EV-00006",
+    "EV-00008",
+    "EV-00012",
+    "EV-01527",
+    "EV-01528",
+    "EV-02932",
+    "EV-02933",
+    "EV-02934",
+    "EV-02961",
+    "EV-03065"
+   ],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b; consistent institutional constraint"
+  },
+  {
+   "source": "cmu_15-122",
+   "target": "cmu_15-251",
+   "decision": "ABSTAIN",
+   "supporting_hypotheses": [],
+   "evidence_refs": [],
+   "constraint_refs": [],
+   "reason": "no eligible preparation hypothesis in either direction; insufficient information"
+  },
+  {
+   "source": "cmu_15-122",
+   "target": "cmu_15-213",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-122->cmu_15-213:1"
+   ],
+   "evidence_refs": [
+    "EV-00006",
+    "EV-02932",
+    "EV-02933",
+    "EV-02934"
+   ],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b; consistent institutional constraint"
+  },
+  {
+   "source": "cmu_15-122",
+   "target": "cmu_15-451",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-122->cmu_15-451:1",
+    "HP:cmu_15-122->cmu_15-451:2",
+    "HP:cmu_15-122->cmu_15-451:4",
+    "HP:cmu_15-122->cmu_15-451:6"
+   ],
+   "evidence_refs": [
+    "EV-00006",
+    "EV-00008",
+    "EV-00012",
+    "EV-00871",
+    "EV-02932",
+    "EV-02933",
+    "EV-02934"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-122",
+   "target": "cmu_15-455",
+   "decision": "ABSTAIN",
+   "supporting_hypotheses": [],
+   "evidence_refs": [],
+   "constraint_refs": [],
+   "reason": "no eligible preparation hypothesis in either direction; insufficient information"
+  },
+  {
+   "source": "cmu_15-112",
+   "target": "cmu_15-150",
+   "decision": "PRECEDES_CONSTRAINT",
+   "supporting_hypotheses": [],
+   "evidence_refs": [],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "institutional constraint only (no evidence-based preparation hypothesis)"
+  },
+  {
+   "source": "cmu_15-112",
+   "target": "cmu_15-210",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-112->cmu_15-210:5",
+    "HP:cmu_15-112->cmu_15-210:9"
+   ],
+   "evidence_refs": [
+    "EV-00100",
+    "EV-00104",
+    "EV-02082",
+    "EV-02083",
+    "EV-02376",
+    "EV-02377",
+    "EV-02378"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-112",
+   "target": "cmu_15-251",
+   "decision": "PRECEDES_CONSTRAINT",
+   "supporting_hypotheses": [],
+   "evidence_refs": [],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "institutional constraint only (no evidence-based preparation hypothesis)"
+  },
+  {
+   "source": "cmu_15-112",
+   "target": "cmu_15-213",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-112->cmu_15-213:5",
+    "HP:cmu_15-112->cmu_15-213:7"
+   ],
+   "evidence_refs": [
+    "EV-00100",
+    "EV-00104",
+    "EV-02082",
+    "EV-02083",
+    "EV-02376",
+    "EV-02377",
+    "EV-02378"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-112",
+   "target": "cmu_15-451",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-112->cmu_15-451:3",
+    "HP:cmu_15-112->cmu_15-451:5"
+   ],
+   "evidence_refs": [
+    "EV-00104",
+    "EV-02082",
+    "EV-02083",
+    "EV-02720",
+    "EV-02721",
+    "EV-02722"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-112",
+   "target": "cmu_15-455",
+   "decision": "ABSTAIN",
+   "supporting_hypotheses": [],
+   "evidence_refs": [],
+   "constraint_refs": [],
+   "reason": "no eligible preparation hypothesis in either direction; insufficient information"
+  },
+  {
+   "source": "cmu_15-150",
+   "target": "cmu_15-210",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-150->cmu_15-210:1",
+    "HP:cmu_15-150->cmu_15-210:2",
+    "HP:cmu_15-150->cmu_15-210:3",
+    "HP:cmu_15-150->cmu_15-210:10"
+   ],
+   "evidence_refs": [
+    "EV-00078",
+    "EV-00082",
+    "EV-00088",
+    "EV-02958",
+    "EV-02959",
+    "EV-02961",
+    "EV-03063",
+    "EV-03065"
+   ],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b; consistent institutional constraint"
+  },
+  {
+   "source": "cmu_15-150",
+   "target": "cmu_15-251",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-150->cmu_15-251:2"
+   ],
+   "evidence_refs": [
+    "EV-00078",
+    "EV-04650",
+    "EV-04651"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-150",
+   "target": "cmu_15-213",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-150->cmu_15-213:1",
+    "HP:cmu_15-150->cmu_15-213:2",
+    "HP:cmu_15-150->cmu_15-213:3",
+    "HP:cmu_15-150->cmu_15-213:4",
+    "HP:cmu_15-150->cmu_15-213:8"
+   ],
+   "evidence_refs": [
+    "EV-00078",
+    "EV-00080",
+    "EV-00082",
+    "EV-00088",
+    "EV-00098",
+    "EV-02958",
+    "EV-02959",
+    "EV-03063"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-150",
+   "target": "cmu_15-451",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-150->cmu_15-451:1",
+    "HP:cmu_15-150->cmu_15-451:2",
+    "HP:cmu_15-150->cmu_15-451:3",
+    "HP:cmu_15-150->cmu_15-451:4",
+    "HP:cmu_15-150->cmu_15-451:6"
+   ],
+   "evidence_refs": [
+    "EV-00088",
+    "EV-00090",
+    "EV-00096",
+    "EV-00098",
+    "EV-00871",
+    "EV-02742"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-150",
+   "target": "cmu_15-455",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-150->cmu_15-455:1",
+    "HP:cmu_15-150->cmu_15-455:2",
+    "HP:cmu_15-150->cmu_15-455:3"
+   ],
+   "evidence_refs": [
+    "EV-00090",
+    "EV-00096",
+    "EV-02742"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-251",
+   "target": "cmu_15-210",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-251->cmu_15-210:1",
+    "HP:cmu_15-251->cmu_15-210:2",
+    "HP:cmu_15-251->cmu_15-210:4",
+    "HP:cmu_15-251->cmu_15-210:19",
+    "HP:cmu_15-251->cmu_15-210:22",
+    "HP:cmu_15-251->cmu_15-210:25"
+   ],
+   "evidence_refs": [
+    "EV-00032",
+    "EV-00034",
+    "EV-00042",
+    "EV-00044",
+    "EV-00052",
+    "EV-00056",
+    "EV-00314",
+    "EV-00315",
+    "EV-00316",
+    "EV-01057",
+    "EV-01058",
+    "EV-01435",
+    "EV-01436",
+    "EV-02744"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports b BEFORE a"
+  },
+  {
+   "source": "cmu_15-210",
+   "target": "cmu_15-213",
+   "decision": "CONFLICT",
+   "supporting_hypotheses": [
+    "HP:cmu_15-210->cmu_15-213:1",
+    "HP:cmu_15-210->cmu_15-213:2",
+    "HP:cmu_15-210->cmu_15-213:3",
+    "HP:cmu_15-210->cmu_15-213:4",
+    "HP:cmu_15-213->cmu_15-210:1",
+    "HP:cmu_15-213->cmu_15-210:2",
+    "HP:cmu_15-213->cmu_15-210:3",
+    "HP:cmu_15-213->cmu_15-210:4"
+   ],
+   "evidence_refs": [
+    "EV-00070",
+    "EV-00074",
+    "EV-00112",
+    "EV-00118",
+    "EV-00128",
+    "EV-00873",
+    "EV-00874",
+    "EV-02478",
+    "EV-02932",
+    "EV-02933",
+    "EV-02934",
+    "EV-02961",
+    "EV-03065"
+   ],
+   "constraint_refs": [],
+   "reason": "preparation hypotheses in both directions; conflict preserved, no precedence proposed"
+  },
+  {
+   "source": "cmu_15-210",
+   "target": "cmu_15-451",
+   "decision": "CONFLICT",
+   "supporting_hypotheses": [
+    "HP:cmu_15-210->cmu_15-451:2",
+    "HP:cmu_15-210->cmu_15-451:5",
+    "HP:cmu_15-210->cmu_15-451:6",
+    "HP:cmu_15-451->cmu_15-210:1",
+    "HP:cmu_15-451->cmu_15-210:2",
+    "HP:cmu_15-451->cmu_15-210:9",
+    "HP:cmu_15-451->cmu_15-210:14",
+    "HP:cmu_15-451->cmu_15-210:27",
+    "HP:cmu_15-451->cmu_15-210:30",
+    "HP:cmu_15-451->cmu_15-210:36"
+   ],
+   "evidence_refs": [
+    "EV-00014",
+    "EV-00022",
+    "EV-00026",
+    "EV-00030",
+    "EV-00112",
+    "EV-00118",
+    "EV-00120",
+    "EV-00183",
+    "EV-00184",
+    "EV-01067",
+    "EV-01068",
+    "EV-01527",
+    "EV-01528",
+    "EV-02932",
+    "EV-02933",
+    "EV-02934",
+    "EV-04394",
+    "EV-04395",
+    "EV-04396",
+    "EV-04721",
+    "EV-04722",
+    "EV-04723",
+    "EV-05209",
+    "EV-05210"
+   ],
+   "constraint_refs": [],
+   "reason": "preparation hypotheses in both directions; conflict preserved, no precedence proposed"
+  },
+  {
+   "source": "cmu_15-210",
+   "target": "cmu_15-455",
+   "decision": "CONFLICT",
+   "supporting_hypotheses": [
+    "HP:cmu_15-210->cmu_15-455:2",
+    "HP:cmu_15-210->cmu_15-455:5",
+    "HP:cmu_15-455->cmu_15-210:1"
+   ],
+   "evidence_refs": [
+    "EV-00062",
+    "EV-00112",
+    "EV-00120",
+    "EV-00183",
+    "EV-00184",
+    "EV-05209",
+    "EV-05210"
+   ],
+   "constraint_refs": [],
+   "reason": "preparation hypotheses in both directions; conflict preserved, no precedence proposed"
+  },
+  {
+   "source": "cmu_15-251",
+   "target": "cmu_15-213",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-251->cmu_15-213:5"
+   ],
+   "evidence_refs": [
+    "EV-00044",
+    "EV-01057",
+    "EV-01058"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-251",
+   "target": "cmu_15-451",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-251->cmu_15-451:1",
+    "HP:cmu_15-251->cmu_15-451:2",
+    "HP:cmu_15-251->cmu_15-451:8",
+    "HP:cmu_15-251->cmu_15-451:16",
+    "HP:cmu_15-251->cmu_15-451:19",
+    "HP:cmu_15-251->cmu_15-451:23",
+    "HP:cmu_15-251->cmu_15-451:27",
+    "HP:cmu_15-251->cmu_15-451:33",
+    "HP:cmu_15-251->cmu_15-451:36",
+    "HP:cmu_15-251->cmu_15-451:40",
+    "HP:cmu_15-251->cmu_15-451:42",
+    "HP:cmu_15-251->cmu_15-451:45",
+    "HP:cmu_15-251->cmu_15-451:48"
+   ],
+   "evidence_refs": [
+    "EV-00032",
+    "EV-00034",
+    "EV-00042",
+    "EV-00044",
+    "EV-00046",
+    "EV-00048",
+    "EV-00050",
+    "EV-00056",
+    "EV-00314",
+    "EV-00315",
+    "EV-00316",
+    "EV-00366",
+    "EV-00367",
+    "EV-00368",
+    "EV-01057",
+    "EV-01058",
+    "EV-01354",
+    "EV-01355",
+    "EV-01435",
+    "EV-01436",
+    "EV-02742",
+    "EV-02744",
+    "EV-03026",
+    "EV-03027",
+    "EV-04065",
+    "EV-04066",
+    "EV-04067",
+    "EV-04072",
+    "EV-04073",
+    "EV-05198",
+    "EV-05200",
+    "EV-05444",
+    "EV-05445"
+   ],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b; consistent institutional constraint"
+  },
+  {
+   "source": "cmu_15-251",
+   "target": "cmu_15-455",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-251->cmu_15-455:1",
+    "HP:cmu_15-251->cmu_15-455:2",
+    "HP:cmu_15-251->cmu_15-455:8",
+    "HP:cmu_15-251->cmu_15-455:16",
+    "HP:cmu_15-251->cmu_15-455:19",
+    "HP:cmu_15-251->cmu_15-455:23",
+    "HP:cmu_15-251->cmu_15-455:27",
+    "HP:cmu_15-251->cmu_15-455:35",
+    "HP:cmu_15-251->cmu_15-455:37",
+    "HP:cmu_15-251->cmu_15-455:39",
+    "HP:cmu_15-251->cmu_15-455:42"
+   ],
+   "evidence_refs": [
+    "EV-00032",
+    "EV-00034",
+    "EV-00042",
+    "EV-00046",
+    "EV-00048",
+    "EV-00050",
+    "EV-00056",
+    "EV-00314",
+    "EV-00315",
+    "EV-00316",
+    "EV-00366",
+    "EV-00367",
+    "EV-00368",
+    "EV-01354",
+    "EV-01355",
+    "EV-01435",
+    "EV-01436",
+    "EV-02742",
+    "EV-02744",
+    "EV-03026",
+    "EV-03027",
+    "EV-04065",
+    "EV-04066",
+    "EV-04067",
+    "EV-05198",
+    "EV-05200",
+    "EV-05444",
+    "EV-05445"
+   ],
+   "constraint_refs": [
+    "cs_edges.csv (institutional prerequisite)"
+   ],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b; consistent institutional constraint"
+  },
+  {
+   "source": "cmu_15-213",
+   "target": "cmu_15-451",
+   "decision": "CONFLICT",
+   "supporting_hypotheses": [
+    "HP:cmu_15-213->cmu_15-451:1",
+    "HP:cmu_15-213->cmu_15-451:4",
+    "HP:cmu_15-451->cmu_15-213:1",
+    "HP:cmu_15-451->cmu_15-213:2",
+    "HP:cmu_15-451->cmu_15-213:6",
+    "HP:cmu_15-451->cmu_15-213:11",
+    "HP:cmu_15-451->cmu_15-213:14"
+   ],
+   "evidence_refs": [
+    "EV-00014",
+    "EV-00022",
+    "EV-00030",
+    "EV-00070",
+    "EV-00074",
+    "EV-00871",
+    "EV-01067",
+    "EV-01068",
+    "EV-02478",
+    "EV-02932",
+    "EV-02933",
+    "EV-02934",
+    "EV-04394",
+    "EV-04395",
+    "EV-04396"
+   ],
+   "constraint_refs": [],
+   "reason": "preparation hypotheses in both directions; conflict preserved, no precedence proposed"
+  },
+  {
+   "source": "cmu_15-213",
+   "target": "cmu_15-455",
+   "decision": "PRECEDES",
+   "supporting_hypotheses": [
+    "HP:cmu_15-213->cmu_15-455:1"
+   ],
+   "evidence_refs": [
+    "EV-00074",
+    "EV-02478"
+   ],
+   "constraint_refs": [],
+   "reason": "eligible preparation hypothesis (k<=1) supports a BEFORE b"
+  },
+  {
+   "source": "cmu_15-451",
+   "target": "cmu_15-455",
+   "decision": "CONFLICT",
+   "supporting_hypotheses": [
+    "HP:cmu_15-451->cmu_15-455:1",
+    "HP:cmu_15-451->cmu_15-455:8",
+    "HP:cmu_15-451->cmu_15-455:12",
+    "HP:cmu_15-451->cmu_15-455:16",
+    "HP:cmu_15-451->cmu_15-455:24",
+    "HP:cmu_15-451->cmu_15-455:27",
+    "HP:cmu_15-455->cmu_15-451:1",
+    "HP:cmu_15-455->cmu_15-451:11"
+   ],
+   "evidence_refs": [
+    "EV-00014",
+    "EV-00024",
+    "EV-00060",
+    "EV-00062",
+    "EV-00322",
+    "EV-01354",
+    "EV-01355",
+    "EV-02334",
+    "EV-02335",
+    "EV-03067",
+    "EV-03068",
+    "EV-04643",
+    "EV-04644",
+    "EV-05444",
+    "EV-05445"
+   ],
+   "constraint_refs": [],
+   "reason": "preparation hypotheses in both directions; conflict preserved, no precedence proposed"
+  }
+ ],
+ "partial_order": [
+  [
+   "cmu_15-112"
+  ],
+  [
+   "cmu_15-150"
+  ],
+  [
+   "cmu_15-122",
+   "cmu_15-251"
+  ],
+  [
+   "cmu_15-210",
+   "cmu_15-213",
+   "cmu_15-451"
+  ],
+  [
+   "cmu_15-455"
+  ]
+ ],
+ "cycles": [],
+ "elapsed_s": 0.0003
+}

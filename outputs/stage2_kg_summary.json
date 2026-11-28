@@ -1,0 +1,15 @@
+{
+ "courses": 654,
+ "concepts": 461,
+ "assertions": 2352,
+ "evidence": 3872,
+ "assertions_by_relation": {
+  "TEACHES": 64,
+  "EDUCATIONAL_DEPENDENCY": 1859,
+  "EXPECTS": 429
+ },
+ "assertions_by_status": {
+  "supported": 1923,
+  "derived": 429
+ }
+}
