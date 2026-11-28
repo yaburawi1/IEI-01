@@ -1,0 +1,107 @@
+{
+ "scenario_courses": {
+  "cmu_15-122": {
+   "name": "Principles of Imperative Computation",
+   "description": "Principles of Imperative Computation. For students with a basic understanding of programming (variables, expressions, loops, arrays, functions). Teaches imperative programming and methods for ensuring the correctness of programs.  Students will learn the process and concepts needed to go from high-level descriptions of algorithms to correct imperative implementations, with specific application to basic data structures and algorithms.  Much of the course will be conducted in a subset of C amenable to verification, with a transition to full C near the end. This course prepares students for 15-213 and 15-210.  NOTE: students must achieve a C or better in order to use  this course to satisfy the pre-requisite for any subsequent Computer  Science course."
+  },
+  "cmu_15-451": {
+   "name": "Algorithm Design and Analysis",
+   "description": "Algorithm Design and Analysis. This course is about the design and analysis of algorithms. We study specific algorithms for a variety of problems, as well as general design and analysis techniques. Specific topics include searching, sorting, algorithms for graph problems, efficient data structures, lower bounds and NP-completeness. A variety of other topics may be covered at the discretion of the instructor. These include parallel algorithms, randomized algorithms, geometric algorithms, low level techniques for efficient programming, cryptography, and cryptographic protocols."
+  },
+  "cmu_15-251": {
+   "name": "Great Theoretical Ideas in Computer Science",
+   "description": "Great Theoretical Ideas in Computer Science. This course is about how to use theoretical ideas to formulate and solve problems in computer science. It integrates mathematical material with general problem solving techniques and computer science applications. Examples are drawn from algorithms, complexity theory, game theory, probability theory, graph theory, automata theory, algebra, cryptography, and combinatorics. Assignments involve both mathematical proofs and programming.  NOTE: students must achieve a C or better in order to use this course to satisfy the pre-requisite for any subsequent Computer Science course."
+  },
+  "cmu_15-455": {
+   "name": "Undergraduate Complexity Theory",
+   "description": "Undergraduate Complexity Theory. Complexity theory is the study of how much of a resource (such as time, space, parallelism, or randomness) is required to perform some of the computations that interest us the most. In a standard algorithms course, one concentrates on giving resource efficient methods to solve interesting problems. In this course, we concentrate on techniques that prove or suggest that there are no efficient methods to solve many important problems.  We will develop the theory of various complexity classes, such as P, NP, co-NP, PH, #P, PSPACE, NC, AC, L, NL, UP, RP, BPP, IP, and PCP. We will study techniques to classify problems according to our available taxonomy. By developing a subtle pattern of reductions between classes we will suggest an (as yet unproven!) picture of how by using limited amounts of various resources, we limit our computational power."
+  },
+  "cmu_15-213": {
+   "name": "Introduction to Computer Systems",
+   "description": "Introduction to Computer Systems. 15-213/18-213 This course provides a programmer's view of how computer systems execute programs, store information, and communicate. It enables students to become more effective programmers, especially in dealing with issues of performance, portability and robustness. It also serves as a foundation for courses on compilers, networks, operating systems, and computer architecture, where a deeper understanding of systems-level issues is required. Topics covered include: machine-level code and its generation by optimizing compilers, performance evaluation and optimization, computer arithmetic, memory organization and management, networking technology and protocols, and supporting concurrent computation. NOTE FOR GRADUATE STUDENTS: This course is not open to graduate students beginning Spring 2015. Graduate students must register for 15-513 instead."
+  },
+  "cmu_15-150": {
+   "name": "Principles of Functional Programming",
+   "description": "Principles of Functional Programming. An introduction to programming based on a \"functional\" model of computation.  The functional model is a natural generalization of algebra in which programs are formulas that describe the output of a computation in terms of its inputs\u2014-that is, as a function.  But instead of being confined to real- or complex-valued functions, the functional model extends the algebraic view to a very rich class of data types, including not only aggregates built up from other types, but also functions themselves as values.  This course is an introduction to programming that is focused on the central concepts of function and type.  One major theme is the interplay between inductive types, which are built up incrementally; recursive functions, which compute over inductive types by decomposition; and proof by structural induction, which is used to prove the correctness and time complexity of a recursive function.  Another major theme is the role of types in structuring large programs into separate modules, and the integration of imperative programming through the introduction of data types whose values may be altered during computation.    NOTE: students must achieve a C or better in order to use   this course to satisfy the pre-requisite for any subsequent Computer   Science course."
+  },
+  "cmu_15-112": {
+   "name": "Fundamentals of Programming and Computer Science",
+   "description": "Fundamentals of Programming and Computer Science. A technical introduction to the fundamentals of programming with an emphasis  on producing clear, robust, and reasonably efficient code using top-down  design, informal analysis, and effective testing and debugging. Starting  from first principles, we will cover a large subset of the Python  programming language, including its standard libraries and programming  paradigms.  We will also target numerous deployment scenarios, including  standalone programs, shell scripts, and web-based applications.  This course assumes no prior programming experience. Even so, it is a  fast-paced and rigorous preparation for 15-122.  Students seeking a more  gentle introduction to computer science should consider first taking 15-110.    NOTE: students must achieve a C or better in order to use   this course to satisfy the pre-requisite for any subsequent Computer   Science course."
+  },
+  "cmu_15-210": {
+   "name": "Parallel and Sequential Data Structures and Algorithms",
+   "description": "Parallel and Sequential Data Structures and Algorithms. Teaches students about how to design, analyze, and program algorithms and data structures.  The course emphasizes parallel algorithms and analysis, and how sequential algorithms can be considered a special case.  The course goes into more theoretical content on algorithm analysis than 15-122 and 15-150 while still including a significant programming component and covering a variety of practical applications such as problems in data analysis, graphics, text processing, and the computational sciences.  NOTE: students must achieve a C or better in order to use this course to satisfy the pre-requisite for any subsequent Computer  Science course."
+  }
+ },
+ "teaches_assertions": 64,
+ "expects_assertions": 0,
+ "semantic_candidates_only": [
+  {
+   "course": "cmu_15-122",
+   "candidates": [
+    "imperative computation",
+    "principles imperative",
+    "principles imperative computation"
+   ]
+  },
+  {
+   "course": "cmu_15-451",
+   "candidates": [
+    "algorithm design analysis",
+    "design analysis"
+   ]
+  },
+  {
+   "course": "cmu_15-251",
+   "candidates": [
+    "great theoretical",
+    "great theoretical ideas",
+    "ideas computer",
+    "ideas computer science",
+    "theoretical ideas",
+    "theoretical ideas computer"
+   ]
+  },
+  {
+   "course": "cmu_15-455",
+   "candidates": [
+    "complexity theory",
+    "undergraduate complexity",
+    "undergraduate complexity theory"
+   ]
+  },
+  {
+   "course": "cmu_15-213",
+   "candidates": [
+    "computer systems"
+   ]
+  },
+  {
+   "course": "cmu_15-150",
+   "candidates": [
+    "principles functional",
+    "principles functional programming"
+   ]
+  },
+  {
+   "course": "cmu_15-112",
+   "candidates": [
+    "programming computer",
+    "programming computer science"
+   ]
+  },
+  {
+   "course": "cmu_15-210",
+   "candidates": [
+    "data structures",
+    "data structures algorithms",
+    "parallel sequential",
+    "parallel sequential data",
+    "sequential data",
+    "sequential data structures",
+    "structures algorithms"
+   ]
+  }
+ ],
+ "elapsed_s": 0.0136
+}

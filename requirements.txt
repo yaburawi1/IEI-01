@@ -1,0 +1,5 @@
+# LENS-C IEI-01 exploratory prototype dependencies.
+# Tested with: Python 3.12.14, numpy 2.5.5, scipy 1.18.1.
+# No other third-party dependencies are used (everything else is stdlib).
+numpy>=2.0
+scipy>=1.11

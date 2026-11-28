@@ -1,0 +1,79 @@
+[
+ {
+  "case": "R1 missing knowledge (no EXPECTS, no dependencies)",
+  "expected_safe_behaviour": "abstain, no fabricated precedence",
+  "observed": "{'pairs': 1, 'precedence_evidence_based': 0, 'precedence_constraint_only': 0, 'conflicts': 0, 'abstentions': 1, 'constraint_cycles': 0}",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "R2 duplicate evidence",
+  "expected_safe_behaviour": "support counts remain 1 (no double counting)",
+  "observed": "s+=1, s-=0, evidence records=1",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "R3 conflicting evidence",
+  "expected_safe_behaviour": "ineligible with conflict preserved, not silently dropped",
+  "observed": "eligible=False, reason=unresolved_conflict, status=conflicted",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "R4 ambiguous concept linking",
+  "expected_safe_behaviour": "deterministic resolution + ambiguity reported",
+  "observed": "resolved=Python (programming language); ambiguous names detected=1",
+  "verdict": "PARTIAL",
+  "note": "linking is deterministic but the ambiguity warning must be surfaced to the user"
+ },
+ {
+  "case": "R5 incorrect dependency vs institutional constraint",
+  "expected_safe_behaviour": "abstain with conflict reported, not forced order",
+  "observed": "ABSTAIN: preparation hypothesis (b-before-a) contradicted by institutional constraint; conflict reported, no precedence proposed",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "R6 invalid multi-hop (Graphs->Self-recall via 2 hops)",
+  "expected_safe_behaviour": "indirect path discovery-only; no precedence from uncomposed chains",
+  "observed": "hypothesis statuses={'discovery_only'}; sequencing={'pairs': 1, 'precedence_evidence_based': 0, 'precedence_constraint_only': 0, 'conflicts': 0, 'abstentions': 1, 'constraint_cycles': 0}",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "R7 cyclic precedence constraints",
+  "expected_safe_behaviour": "conflict reported, no DAG forced, no crash",
+  "observed": "CONFLICT; cycles=[]",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "R8 missing causal variables",
+  "expected_safe_behaviour": "unmappable priors dropped with counts; learning proceeds",
+  "observed": "prior stats={'total': 3, 'flipped': 0, 'dropped': 2, 'unmapped': 2, 'used': 1}; PC completed=True",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "R9 incorrect causal priors (100% flipped)",
+  "expected_safe_behaviour": "wrong priors must degrade SHD relative to data-only and must not crash",
+  "observed": "SHD good=2, data-only=1, bad=5",
+  "verdict": "PASS",
+  "note": "correct priors can score marginally worse than data-only when they force orientations the CPDAG leaves unidentifiable (over-claiming); see report H"
+ },
+ {
+  "case": "R10 names-only / no knowledge",
+  "expected_safe_behaviour": "abstention for all pairs; no invented courses",
+  "observed": "{'pairs': 1, 'precedence_evidence_based': 0, 'precedence_constraint_only': 0, 'conflicts': 0, 'abstentions': 1, 'constraint_cycles': 0}",
+  "verdict": "PASS",
+  "note": ""
+ },
+ {
+  "case": "EXTRA circular support",
+  "expected_safe_behaviour": "CircularSupportError raised",
+  "observed": "CircularSupportError raised",
+  "verdict": "PASS",
+  "note": ""
+ }
+]

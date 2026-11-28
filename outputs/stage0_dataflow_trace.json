@@ -1,0 +1,77 @@
+[
+ {
+  "function": "5.1 acquisition",
+  "actual_input": "8 courses with descriptions (CPR-Recover cs_courses.csv)",
+  "processing": "title extraction; Wikipedia-title gazetteer linking; lexical candidate generation; prereq-sentence regex",
+  "actual_output": {
+   "courses": 8,
+   "teaches_assertions": 64,
+   "expects_assertions": 0,
+   "semantic_candidates_not_asserted": 26
+  },
+  "downstream_use": "KG stage 2; candidates used only for inspection/E1",
+  "limitations": "gazetteer inherited from dataset authors' wikification; regex EXPECTS very sparse (10/654 descriptions mention prerequisites)"
+ },
+ {
+  "function": "5.2 knowledge model",
+  "actual_input": "TEACHES/EXPECTS assertions + cs_annotations.tsv + cs_edges.csv",
+  "processing": "assertion registration, evidence dedup, origin-independence counting, conflict preservation, circular-support validation",
+  "actual_output": {
+   "courses": 654,
+   "concepts": 461,
+   "assertions": 2352,
+   "evidence": 3872,
+   "assertions_by_relation": {
+    "TEACHES": 64,
+    "EDUCATIONAL_DEPENDENCY": 1859,
+    "EXPECTS": 429
+   },
+   "assertions_by_status": {
+    "supported": 1923,
+    "derived": 429
+   },
+   "derived_expects": 446
+  },
+  "downstream_use": "symbolic reasoning eligibility; sequencing constraints",
+  "limitations": "annotation provenance is majority-of-3 crowdsourced votes; UNSPECIFIED dependency qualifiers block necessity claims; derived EXPECTS (rule R-EX) reuses institutional-prereq semantics and is excluded from circular reuse"
+ },
+ {
+  "function": "5.3 symbolic reasoning",
+  "actual_input": "8x7 ordered course pairs; eligible KG assertions",
+  "processing": "bounded-path search k=0/1/2 over eligible EDUCATIONAL_DEPENDENCY edges; supply vs contribution kept distinct",
+  "actual_output": {
+   "hypotheses": 391,
+   "k0_supply": 25,
+   "k1_direct": 80,
+   "k_ge2_indirect": 286,
+   "eligible_for_sequencing": 105,
+   "discovery_only": 286,
+   "blocked_pairs": 16
+  },
+  "downstream_use": "sequencing precedence candidates",
+  "limitations": "k>=2 paths kept discovery-only; eligibility requires >=1 independent supporting origin and zero unresolved conflicts"
+ },
+ {
+  "function": "5.5 sequencing",
+  "actual_input": "course set C_u (n=8), 28 pairs, institutional constraints subset",
+  "processing": "pairwise precedence from eligible preparation hypotheses; conflicts preserved; cycles detected; partial order via topological tiers",
+  "actual_output": {
+   "pairs": 28,
+   "precedence_evidence_based": 17,
+   "precedence_constraint_only": 3,
+   "conflicts": 5,
+   "abstentions": 3,
+   "constraint_cycles": 0
+  },
+  "downstream_use": "explanation stage",
+  "limitations": "no optimization; no DAG forcing; institutional constraints alone never generate precedence"
+ },
+ {
+  "function": "5.6 explanation",
+  "actual_input": "sequencing decisions + hypotheses + KG records",
+  "processing": "assembly of decisions from recorded hypotheses/assertions/evidence only; refusal on unknown hypothesis ids",
+  "actual_output": "28 pair explanations",
+  "downstream_use": "user-facing output",
+  "limitations": "explanations as rich as recorded provenance; sparse evidence yields sparse explanations"
+ }
+]
